@@ -1,0 +1,6 @@
+interface:
+  display_name: "Quote Check"
+  short_description: "Catch discount and minimum charge errors in service quotes"
+  default_prompt: "Use $quote-check to check the math on this quote and show the largest discount that meets my margin target."
+  brand_color: "#146252"
+  icon_large: "./assets/w.svg"

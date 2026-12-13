@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+ <title id="title">Quote Check by Webnomous</title>
+ <desc id="desc">In a sample catering quote, 9.99 percent off preserves the target gross margin. Ten percent falls short by two cents.</desc>
+ <defs>
+ <pattern id="ticks" width="14" height="8" patternUnits="userSpaceOnUse"><path d="M0 0v8" stroke="#c1e6c0" stroke-width="2"/></pattern>
+ <linearGradient id="field" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123b33"/><stop offset="1" stop-color="#0b2f27"/></linearGradient>
+ </defs>
+ <rect width="1200" height="420" fill="url(#field)" rx="25"/>
+ <g stroke="#539280" fill="none" stroke-width="1" opacity=".28"><circle r="45" cx="1110" cy="46"/><circle r="62" cx="1110" cy="46"/><circle r="79" cx="1110" cy="46"/><circle r="96" cx="1110" cy="46"/><circle r="113" cx="1110" cy="46"/><circle r="130" cx="1110" cy="46"/><circle r="147" cx="1110" cy="46"/><circle r="164" cx="1110" cy="46"/><circle r="181" cx="1110" cy="46"/><circle r="198" cx="1110" cy="46"/><circle r="215" cx="1110" cy="46"/><circle r="232" cx="1110" cy="46"/><circle r="249" cx="1110" cy="46"/><circle r="266" cx="1110" cy="46"/><circle r="283" cx="1110" cy="46"/><circle r="300" cx="1110" cy="46"/><circle r="317" cx="1110" cy="46"/><circle r="334" cx="1110" cy="46"/><circle r="351" cx="1110" cy="46"/><circle r="368" cx="1110" cy="46"/><circle r="385" cx="1110" cy="46"/><circle r="402" cx="1110" cy="46"/><circle r="419" cx="1110" cy="46"/><circle r="436" cx="1110" cy="46"/><circle r="453" cx="1110" cy="46"/><circle r="470" cx="1110" cy="46"/><circle r="487" cx="1110" cy="46"/><circle r="504" cx="1110" cy="46"/></g><svg x="51" y="41" width="44" height="35" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64">
+  <defs><linearGradient id="wave" x1="0" y1="0" x2="1" y2=".6" gradientUnits="objectBoundingBox"><stop stop-color="#387bff"/><stop offset="1" stop-color="#75eaff"/></linearGradient></defs><path d="M7 11c0 23 0 41 13 41 12 0 12-40 20-40s8 40 20 40c13 0 13-18 13-41" fill="none" stroke="url(#wave)" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+</svg>
+
+ <g fill="#f7f7e9" font-family="Helvetica,Arial,sans-serif">
+  <text x="110" y="68" font-size="25" font-weight="600" letter-spacing="-.9">Webnomous</text>
+  <text x="48" y="208" font-family="Georgia,serif" font-size="105" letter-spacing="-6">Quote <tspan fill="#dcf49a" font-style="italic">Check</tspan></text>
+  <text x="56" y="269" font-size="30" letter-spacing="-.6">How low can your price go?</text>
+  <text x="56" y="361" font-size="17" fill="#bad0c4" font-weight="600" letter-spacing="2">OFFLINE WEB APP   /   CLI   /   AGENT SKILL</text>
+  <rect x="708" y="45" width="435" height="330" rx="20" fill="#f7f6ee"/>
+  <g fill="#143b32">
+   <text x="744" y="98" font-size="17" font-weight="600" letter-spacing="2">SAMPLE DISCOUNT LIMIT</text>
+   <text x="739" y="197" font-size="96" font-family="Georgia,serif" letter-spacing="-6">9.99%</text>
+   <rect x="744" y="226" width="362" height="12" rx="6" fill="#dadfd3"/>
+   <rect x="744" y="226" width="258" height="12" rx="6" fill="#41775f"/>
+   <path d="M1002 218v28" stroke="#123c32" stroke-width="3"/>
+   <path d="M744 275h362" stroke-dasharray="6 4" stroke="#b1beaf"/>
+   <text x="744" y="317" font-size="23" letter-spacing="-.6">10% off misses the target</text>
+   <text x="744" y="346" font-size="23" letter-spacing="-.6">by <tspan font-weight="bold">two cents.</tspan></text>
+  </g>
+ </g>
+</svg>

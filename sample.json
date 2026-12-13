@@ -1,0 +1,12 @@
+{
+  "quantity": 65,
+  "base": 180,
+  "rate": 32,
+  "minimum": 2000,
+  "service": 5,
+  "deposit": 25,
+  "discount": 15,
+  "fixed": 520,
+  "variable": 15,
+  "target": 30
+}
